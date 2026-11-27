@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vivah Seva – Samuhik Vivah 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5fa;--sf:#fff;--tx:#34123f;--mu:#85688f;--ln:#f0dbe8;--pk:#e6247a;--mg:#ffb400;--tl:#12a594;--pu:#7b3fe4;--ok:#0d7a6d;--okb:#d8f5ef;--wn:#9a5b00;--wnb:#fff0cc;--h1:#3a1245;--h2:#9b1d68;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0d24;--sf:#281536;--tx:#fdeff5;--mu:#b99bc4;--ln:#43245a;--ok:#5fe0cb;--okb:#10413b;--wn:#ffcf5c;--wnb:#40300a;--h1:#2a0c36;--h2:#7d1556;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--bg);color:var(--tx);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);line-height:1.45}
+button,input,select{font:inherit;color:inherit}
+.disp,h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:linear-gradient(120deg,var(--h1),var(--h2));color:#fff;padding:10px 16px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:18px;background:radial-gradient(circle at 11px 8px,var(--mg) 7px,transparent 8px) 0 0/44px 18px repeat-x,radial-gradient(circle at 33px 8px,var(--pk) 7px,transparent 8px) 0 0/44px 18px repeat-x;pointer-events:none}
+header h1{font-size:22px;margin:0;flex:1;min-width:150px;line-height:1.1}header h1 small{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:12px;opacity:.85}
+.pill{border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.12);color:#fff;border-radius:99px;padding:5px 13px;font-size:13px;cursor:pointer}
+.sync{display:inline-flex;gap:7px;align-items:center}.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;animation:pl 1.8s infinite}.off .dot{background:#f87171;animation:none}
+@keyframes pl{50%{box-shadow:0 0 0 6px rgba(74,222,128,.0);opacity:.5}}
+nav{display:flex;gap:6px;overflow-x:auto;padding:22px 12px 6px;max-width:1000px;margin:auto}
+nav button{border:1px solid var(--ln);background:var(--sf);padding:8px 15px;border-radius:99px;cursor:pointer;white-space:nowrap;font-weight:600;transition:transform .15s}
+nav button:hover{transform:translateY(-2px)}nav button.on{background:var(--pk);color:#fff;border-color:var(--pk)}
+main{max-width:1000px;margin:auto;padding:12px 16px 40px}
+h2{font-size:26px;margin:6px 0 14px}h3{font-size:18px;margin:22px 0 10px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:18px;overflow:hidden;transition:transform .18s,box-shadow .18s;cursor:pointer}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 10px 24px rgba(155,29,104,.18)}
+.band{height:46px}.av{width:58px;height:58px;border-radius:50%;margin:-30px 0 0 14px;border:4px solid var(--sf);display:grid;place-items:center;color:#fff;font-family:"Yeseva One",serif;font-size:19px}
+.cb{padding:6px 14px 14px}.cb b{font-family:"Yeseva One",serif;font-weight:400;font-size:17px;display:block}.cb span{color:var(--mu);font-size:13px}
+.tag{display:inline-block;font-size:12px;padding:3px 10px;border-radius:99px;font-weight:600;margin-top:6px;margin-right:4px}
+.confirmed,.in{background:var(--okb);color:var(--ok)}.pending{background:var(--wnb);color:var(--wn)}.slot{background:var(--ln);color:var(--tx)}
+.stats{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.stat{border-radius:18px;padding:14px;color:#fff;cursor:pointer;transition:transform .15s;border:0;text-align:left}.stat:hover{transform:scale(1.04)}
+.stat b{font-family:"Yeseva One",serif;font-weight:400;font-size:34px;display:block;line-height:1.1}.stat span{font-size:13px;opacity:.95}
+.panel{background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:16px;margin-top:14px}
+.cd{display:flex;gap:10px;margin-top:12px}.cd div{background:rgba(255,255,255,.16);border-radius:14px;padding:10px 4px;min-width:62px;text-align:center}.cd b{font-family:"Yeseva One",serif;font-weight:400;font-size:28px;display:block;line-height:1}.cd span{font-size:11px;opacity:.85}
+.hero{background:linear-gradient(135deg,var(--h1),var(--h2) 60%,#d6246e);color:#fff;border-radius:22px;padding:24px 20px;position:relative;overflow:hidden}
+.hero::before{content:"❀";position:absolute;right:-10px;top:-30px;font-size:150px;opacity:.12}.hero h2{font-size:30px;margin:0 0 4px}.hero p{margin:2px 0;opacity:.92}
+.btn{border:0;background:var(--pk);color:#fff;padding:10px 18px;border-radius:99px;cursor:pointer;font-weight:600;transition:transform .12s}
+.btn:active{transform:scale(.94)}.btn.s{background:transparent;color:var(--tx);border:1px solid var(--ln)}.btn.g{background:var(--tl)}.btn.y{background:var(--mg);color:#3a1245}
+:focus-visible{outline:3px solid var(--mg);outline-offset:2px}
+input,select{border:1px solid var(--ln);background:var(--bg);border-radius:12px;padding:10px 12px;width:100%}
+.tools{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;align-items:center}.tools input{flex:1;min-width:160px}.tools select{width:auto}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid var(--ln);background:var(--sf);border-radius:99px;padding:6px 13px;cursor:pointer;font-size:14px}.chip.on{background:var(--tx);color:var(--bg)}
+.modal{position:fixed;inset:0;background:rgba(40,8,50,.6);z-index:20;display:flex;align-items:flex-end;justify-content:center;animation:fd .2s}
+.sheet{background:var(--sf);width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:24px 24px 0 0;padding:18px;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px));animation:up .25s}
+@keyframes fd{from{opacity:0}}@keyframes up{from{transform:translateY(40px)}}
+@media(min-width:700px){.modal{align-items:center}.sheet{border-radius:24px}}
+.f{display:grid;gap:10px;grid-template-columns:1fr 1fr}.f label{font-size:13px;color:var(--mu);display:block;margin-bottom:3px}
+.scan{border:2px dashed var(--pk);border-radius:22px;padding:22px;text-align:center;background:var(--sf)}
+.vf{position:relative;width:190px;height:190px;margin:0 auto 14px;border-radius:18px;background:repeating-conic-gradient(var(--ln) 0 25%,transparent 0 50%) 0 0/24px 24px;overflow:hidden;display:grid;place-items:center;font-size:54px}
+.vf i{position:absolute;left:0;right:0;height:4px;background:var(--pk);box-shadow:0 0 14px var(--pk);animation:sc 1.2s ease-in-out infinite alternate}@keyframes sc{from{top:4%}to{top:94%}}
+.res{margin-top:14px;padding:16px;border-radius:16px;font-weight:600;animation:up .3s}
+.res.good{background:var(--okb);color:var(--ok)}.res.warn{background:var(--wnb);color:var(--wn)}
+.bar{height:14px;background:var(--ln);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--mg),var(--pk));transition:width .5s}
+.tl{border-left:3px solid var(--pk);margin-left:8px;padding-left:18px}.tl div{position:relative;padding:8px 0}.tl div::before{content:"";position:absolute;left:-27px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--mg);border:2px solid var(--sf)}.tl b{color:var(--pk)}
+.wall{display:flex;flex-wrap:wrap;gap:8px}.wall span{border-radius:99px;padding:7px 15px;color:#fff;font-weight:600;font-size:14px}
+.note{background:var(--wnb);color:var(--wn);padding:10px 14px;border-radius:14px;margin-bottom:8px}
+.gf{display:flex;flex-wrap:wrap;gap:8px}.gf button{font-size:22px;border:1px solid var(--ln);background:var(--bg);border-radius:14px;padding:8px 12px;cursor:pointer}.gf button:hover{background:var(--mg)}
+.vc{padding:14px;border-radius:18px;border:2px solid var(--ln);background:var(--sf);cursor:pointer;text-align:left;transition:all .2s;display:block;width:100%}.vc.p{border-color:var(--tl);background:var(--okb)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(22px + env(safe-area-inset-bottom,0px));background:var(--tx);color:var(--bg);padding:11px 20px;border-radius:99px;z-index:50;display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header id="hd"></header><nav id="nv"></nav><main id="mn"></main><div id="toast" role="status"></div>
+<script>
+var S={role:"committee",tab:"dash",online:true,q:"",flt:"all",queue:0,ci:null,busy:false,couples:[],vols:[]};
+var COL=["#e6247a","#7b3fe4","#12a594","#ff6b3d","#d6246e","#2f6fed","#c18100","#0f8f5f"];
+var NAMES=[["Rakesh Patel","Kinjal Shah","Maninagar"],["Hitesh Solanki","Nisha Parmar","Naroda"],["Jignesh Rathod","Pooja Vaghela","Bapunagar"],["Dipak Chauhan","Heena Thakor","Vatva"],["Mehul Prajapati","Ritu Desai","Odhav"],["Alpesh Makwana","Sejal Barot","Narol"],["Kalpesh Joshi","Dhara Mehta","Isanpur"],["Bhavesh Rana","Komal Zala","Chandkheda"],["Chirag Dave","Mansi Trivedi","Sola"],["Paresh Gohil","Jyoti Raval","Ghatlodia"]];
+NAMES.forEach(function(n,i){S.couples.push({id:"c"+(i+1),no:i+1,g:n[0],b:n[1],vil:n[2],ph:"98250"+(10000+i*137),st:i<6?"confirmed":"pending",slot:(10+Math.floor(i/3))+":"+(["00","20","40"][i%3]),ci:i<2,gifts:i<2?["🍲"]:[]})});
+[["Ramesh Bhai","Registration","🎫","10:00",1],["Sunita Ben","Food","🍛","08:00",1],["Vikram","Stage","🎤","09:00",0],["Anjali","Parking","🚗","08:30",0],["Naresh Bhai","Decoration","🌸","07:00",1],["Meena Ben","Guest welcome","🙏","09:30",0]].forEach(function(v,i){S.vols.push({id:i,n:v[0],t:v[1],e:v[2],sh:v[3],pr:!!v[4]})});
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+function toast(m){var t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(function(){t.style.display="none"},2300)}
+function w(){if(!S.online)S.queue++}
+function confetti(n){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;var c=document.createElement("canvas");c.style.cssText="position:fixed;inset:0;pointer-events:none;z-index:60";c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);var x=c.getContext("2d"),p=[],f=0;
+for(var i=0;i<n;i++)p.push({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*15,vy:-Math.random()*14-3,s:Math.random()*7+4,c:COL.concat("#ffb400")[i%9],r:Math.random()*6,vr:Math.random()*.4-.2});
+(function t(){x.clearRect(0,0,c.width,c.height);p.forEach(function(q){q.x+=q.vx;q.y+=q.vy;q.vy+=.38;q.vx*=.99;q.r+=q.vr;x.save();x.translate(q.x,q.y);x.rotate(q.r);x.fillStyle=q.c;x.fillRect(-q.s/2,-q.s/3,q.s,q.s*.6);x.restore()});if(++f<120)requestAnimationFrame(t);else c.remove()})()}
+function tabs(){var r=S.role;return r=="committee"?[["dash","🏠 Home"],["cpl","💑 Couples"],["chk","📲 Check-in"],["vol","🙌 Volunteers"],["pub","🎉 Guest page"]]:r=="volunteer"?[["chk","📲 Check-in"],["cpl","💑 Couples"],["vol","🙌 My shift"],["pub","🎉 Guest page"]]:[["pub","🎉 Guest page"]]}
+function head(){$("hd").innerHTML='<h1>Vivah Seva 💍<small>Samuhik Vivah Samaroh · 20 Dec 2026</small></h1>'+
+'<button class="pill sync '+(S.online?"":"off")+'" onclick="S.online=!S.online;if(S.online&&S.queue){toast(S.queue+\' changes synced ✓\');S.queue=0}else toast(S.online?\'Back online\':\'Offline mode: changes are saved on this phone\');R()"><span class="dot"></span>'+(S.online?"Synced":"Offline · "+S.queue+" waiting")+'</button>'+
+'<select class="pill" style="width:auto" onchange="S.role=this.value;S.tab=tabs()[0][0];R()" aria-label="Switch role">'+["committee","volunteer","public"].map(function(r){return'<option style="color:#000" value="'+r+'"'+(S.role==r?" selected":"")+'>View as: '+r+'</option>'}).join("")+'</select>'}
+function nav(){$("nv").innerHTML=tabs().map(function(t){return'<button class="'+(S.tab==t[0]?"on":"")+'" onclick="S.tab=\''+t[0]+'\';R()">'+t[1]+'</button>'}).join("")}
+function R(){if(!tabs().some(function(t){return t[0]==S.tab}))S.tab=tabs()[0][0];head();nav();$("mn").innerHTML={dash:dash,cpl:cpl,chk:chk,vol:vol,pub:pub}[S.tab]();tick()}
+function tick(){var e=$("cd");if(!e)return;var d=new Date(2026,11,20,8,0)-new Date();if(d<0)d=0;var v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];e.innerHTML=["Days","Hours","Mins","Secs"].map(function(l,i){return"<div><b>"+v[i]+"</b><span>"+l+"</span></div>"}).join("")}
+setInterval(tick,1000);
+function tg(s){return'<span class="tag '+s+'">'+(s=="confirmed"?"Confirmed":"Pending")+'</span>'}
+function mono(x){return x.g[0]+"♥"+x.b[0]}
+function go(f){S.flt=f;S.tab="cpl";R()}
+function ring(p){var c=2*Math.PI*44;return'<svg viewBox="0 0 100 100" width="120" height="120"><circle cx="50" cy="50" r="44" fill="none" stroke="var(--ln)" stroke-width="10"/><circle cx="50" cy="50" r="44" fill="none" stroke="var(--pk)" stroke-width="10" stroke-linecap="round" stroke-dasharray="'+(c*p)+' '+c+'" transform="rotate(-90 50 50)" style="transition:stroke-dasharray .6s"/><text x="50" y="57" text-anchor="middle" font-size="22" font-family="Yeseva One" fill="var(--tx)">'+Math.round(p*100)+'%</text></svg>'}
+function dash(){var c=S.couples,cf=c.filter(function(x){return x.st=="confirmed"}).length,ci=c.filter(function(x){return x.ci}).length,pr=S.vols.filter(function(v){return v.pr}).length,gf=c.reduce(function(a,x){return a+x.gifts.length},0);
+return'<div class="hero"><h2>Samuhik Vivah 2026</h2><p>Sunday, 20 December · Community Hall</p><div class="cd" id="cd"></div></div><h3>Today at a glance</h3><div class="stats">'+
+'<button class="stat" style="background:var(--pk)" onclick="go(\'all\')"><b>'+c.length+'</b><span>Couples registered</span></button>'+
+'<button class="stat" style="background:var(--tl)" onclick="go(\'confirmed\')"><b>'+cf+'</b><span>Confirmed</span></button>'+
+'<button class="stat" style="background:var(--pu)" onclick="go(\'pending\')"><b>'+(c.length-cf)+'</b><span>Waiting for confirmation</span></button>'+
+'<button class="stat" style="background:#d98a00" onclick="S.tab=\'vol\';R()"><b>'+pr+'/'+S.vols.length+'</b><span>Volunteers present</span></button></div>'+
+'<div class="panel" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">'+ring(ci/Math.max(1,cf))+'<div><h3 style="margin:0">Check-in</h3><p style="margin:4px 0">'+ci+' of '+cf+' confirmed couples have arrived.</p><p style="margin:0;color:var(--mu)">'+gf+' gift sets given so far.</p></div></div>'+
+'<h3>Waiting for confirmation</h3>'+(c.filter(function(x){return x.st=="pending"}).map(function(x){return'<div class="panel" style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding:10px 14px"><b>#'+x.no+' '+esc(x.g)+' &amp; '+esc(x.b)+'</b><button class="btn g" onclick="setS(\''+x.id+'\',\'confirmed\')">Confirm</button></div>'}).join("")||'<p>Everyone is confirmed. Wonderful! 🎊</p>')}
+function cpl(){var ro=S.role=="volunteer",l=S.couples.filter(function(x){return(S.flt=="all"||x.st==S.flt)&&(x.g+x.b+x.no+x.vil).toLowerCase().indexOf(S.q.toLowerCase())>-1});
+return'<h2>Couples</h2><div class="tools"><input id="q" placeholder="Search name, village or couple no." value="'+esc(S.q)+'" oninput="S.q=this.value;var p=this.selectionStart;R();var e=$(\'q\');e.focus();e.setSelectionRange(p,p)">'+(ro?"":'<button class="btn" onclick="addC()">＋ Add couple</button>')+'</div><div class="chips" style="margin-bottom:14px">'+[["all","All"],["confirmed","Confirmed"],["pending","Pending"]].map(function(o){return'<button class="chip '+(S.flt==o[0]?"on":"")+'" onclick="S.flt=\''+o[0]+'\';R()">'+o[1]+'</button>'}).join("")+'</div>'+
+(l.length?'<div class="grid">'+l.map(function(x){var c=COL[x.no%8];return'<div class="card" tabindex="0" onclick="op(\''+x.id+'\')" onkeydown="if(event.key==\'Enter\')op(\''+x.id+'\')"><div class="band" style="background:linear-gradient(120deg,'+c+','+COL[(x.no+3)%8]+')"></div><div class="av" style="background:'+c+'">'+mono(x)+'</div><div class="cb"><b>'+esc(x.g.split(" ")[0])+' &amp; '+esc(x.b.split(" ")[0])+'</b><span>'+esc(x.vil)+'</span><br>'+tg(x.st)+'<span class="tag slot">⏰ '+x.slot+'</span>'+(x.ci?'<span class="tag in">Arrived ✓</span>':"")+'</div></div>'}).join("")+'</div>':'<div class="panel">No couples match. Clear the search or add a new couple. 💐</div>')}
+function qr(id){var h=0,s=id+"vivah";for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;var o="",N=21,fi=function(x,y){return(x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12)};
+for(var y=0;y<N;y++)for(var x=0;x<N;x++){var on;if(fi(x,y)){var lx=x>12?x-14:x,ly=y>12?y-14:y;on=lx==0||ly==0||lx==6||ly==6||(lx>1&&lx<5&&ly>1&&ly<5);if(lx>6||ly>6)on=false}else{h=(h*1103515245+12345)>>>0;on=(h>>>16)&1}if(on)o+='<rect x="'+x+'" y="'+y+'" width="1" height="1"/>'}
+return'<svg viewBox="-1 -1 23 23" width="120" height="120" style="background:#fff;border-radius:12px" fill="#000">'+o+'</svg>'}
+function op(id){var x=S.couples.find(function(c){return c.id==id}),ro=S.role=="volunteer",c=COL[x.no%8];
+var m=document.createElement("div");m.className="modal";m.id="md";m.onclick=function(e){if(e.target==m)cl()};
+m.innerHTML='<div class="sheet"><div style="display:flex;justify-content:space-between;gap:10px"><div class="disp" style="font-size:24px;color:'+c+'">#'+x.no+' '+esc(x.g)+' ♥ '+esc(x.b)+'</div><button class="btn s" onclick="cl()">✕</button></div><p style="color:var(--mu);margin:4px 0">'+esc(x.vil)+' · '+esc(x.ph)+'</p>'+tg(x.st)+'<span class="tag slot">⏰ Slot '+x.slot+'</span>'+
+(ro?"":'<div class="tools" style="margin-top:14px">'+(x.st=="pending"?'<button class="btn g" onclick="setS(\''+id+'\',\'confirmed\')">Confirm couple</button>':'<button class="btn s" onclick="setS(\''+id+'\',\'pending\')">Move to pending</button>')+'</div>')+
+'<h3>Entry pass</h3><div style="display:flex;gap:14px;align-items:center">'+qr(x.id)+'<div><b>Couple no. '+x.no+'</b><br><span style="color:var(--mu);font-size:13px">Sample pass. The real QR will hold only the couple number.</span><br><button class="btn s" style="margin-top:8px" onclick="toast(\'Pass sent to print queue (demo)\')">🖨 Print pass</button></div></div>'+
+'<h3>Gifts given</h3><div class="gf" id="gl">'+(x.gifts.length?x.gifts.map(function(g){return'<span style="font-size:30px">'+g+'</span>'}).join(""):'<span style="color:var(--mu)">Nothing yet. Tap a gift below when it is handed over.</span>')+'</div>'+
+'<div class="gf" style="margin-top:12px">'+[["🍲","Utensils"],["👗","Clothes"],["🛏","Bedding"],["📿","Ornaments"],["🪑","Furniture"]].map(function(g){return'<button title="'+g[1]+'" aria-label="Give '+g[1]+'" onclick="gift(\''+id+'\',\''+g[0]+'\')">'+g[0]+'</button>'}).join("")+'</div></div>';document.body.appendChild(m)}
+function cl(){var m=$("md");if(m)m.remove();R()}
+function setS(id,s){var x=S.couples.find(function(c){return c.id==id});x.st=s;w();if(s=="confirmed")confetti(90);toast("Couple #"+x.no+(s=="confirmed"?" confirmed 🎉":" moved to pending"));cl()}
+function gift(id,g){var x=S.couples.find(function(c){return c.id==id});x.gifts.push(g);w();toast("Gift recorded "+g);confetti(25);cl();op(id)}
+function addC(){var m=document.createElement("div");m.className="modal";m.id="md";
+m.innerHTML='<div class="sheet"><h2>Add a new couple 💐</h2><div class="f"><div><label>Groom name</label><input id="g"></div><div><label>Bride name</label><input id="b"></div><div><label>Groom date of birth</label><input id="gd" type="date"></div><div><label>Bride date of birth</label><input id="bd" type="date"></div><div><label>Village / area</label><input id="v"></div><div><label>Contact phone</label><input id="p" inputmode="tel"></div></div><p id="er" style="color:#d11a4d"></p><div class="tools"><button class="btn" onclick="saveC()">Save couple</button><button class="btn s" onclick="cl()">Cancel</button></div></div>';document.body.appendChild(m)}
+function age(d){return(Date.now()-new Date(d))/31557600000}
+function saveC(){var g=$("g").value.trim(),b=$("b").value.trim(),v=$("v").value.trim(),gd=$("gd").value,bd=$("bd").value,e=$("er");
+if(!g||!b||!v||!gd||!bd){e.textContent="Fill all fields: names, dates of birth and village.";return}
+if(age(gd)<21||age(bd)<18){e.textContent="Legal age not met: groom must be 21+ and bride 18+.";return}
+var n=S.couples.length+1;S.couples.push({id:"c"+n,no:n,g:g,b:b,vil:v,ph:$("p").value,st:"pending",slot:"—",ci:false,gifts:[]});w();confetti(60);toast("Couple #"+n+" added. Confirm them when ready.");cl()}
+function chk(){var r=S.ci,cf=S.couples.filter(function(c){return c.st=="confirmed"}).length,ar=S.couples.filter(function(c){return c.ci});
+return'<h2>Check-in</h2><div class="scan"><div class="vf">'+(S.busy?'<i></i>📱':'📷')+'</div><p style="margin:0 0 12px"><b>Scan the couple’s QR pass</b><br><span style="color:var(--mu);font-size:13px">Demo: camera is simulated.</span></p><div class="tools" style="justify-content:center"><input id="cn" inputmode="numeric" placeholder="Couple no." style="max-width:140px;flex:none"><button class="btn" onclick="doCi($(\'cn\').value)">Check in</button><button class="btn y" onclick="sim()">✨ Simulate scan</button></div></div>'+
+(r?'<div class="res '+r.k+'">'+r.m+'</div>':"")+'<h3>Arrived: '+ar.length+' of '+cf+'</h3><div class="bar"><i style="width:'+(ar.length/Math.max(1,cf)*100)+'%"></i></div><div class="wall" style="margin-top:12px">'+ar.map(function(c){return'<span style="background:'+COL[c.no%8]+'">#'+c.no+' '+esc(c.g.split(" ")[0])+' ♥ '+esc(c.b.split(" ")[0])+'</span>'}).join("")+'</div>'}
+function sim(){if(S.busy)return;var l=S.couples.filter(function(c){return c.st=="confirmed"&&!c.ci}),n=l.length?l[Math.floor(Math.random()*l.length)].no:99;S.busy=true;S.ci=null;R();setTimeout(function(){S.busy=false;doCi(n)},1400)}
+function doCi(n){var x=S.couples.find(function(c){return c.no==n});
+if(!x)S.ci={k:"warn",m:"No couple with number "+esc(n)+". Check the pass and try again."};
+else if(x.st!="confirmed")S.ci={k:"warn",m:"Couple #"+x.no+" is not confirmed yet. Send them to the registration desk."};
+else if(x.ci)S.ci={k:"warn",m:"Couple #"+x.no+" has already checked in."};
+else{x.ci=true;w();confetti(110);S.ci={k:"good",m:"🎊 Welcome "+esc(x.g)+" &amp; "+esc(x.b)+" (#"+x.no+"). Slot "+x.slot+"."+(S.online?"":" Saved on this phone, will sync later.")}}
+R()}
+function vol(){var ro=S.role=="volunteer",pr=S.vols.filter(function(v){return v.pr}).length;return'<h2>'+(ro?"My shift":"Volunteers")+'</h2>'+(ro?'<div class="panel">You are on <b>Registration desk 🎫</b> from 10:00. Tap your card when you arrive.</div>':"")+
+'<p>'+pr+' of '+S.vols.length+' present</p><div class="bar" style="margin-bottom:14px"><i style="width:'+(pr/S.vols.length*100)+'%"></i></div><div class="grid">'+
+S.vols.map(function(v){return'<button class="vc '+(v.pr?"p":"")+'" onclick="mark('+v.id+')"><span style="font-size:32px">'+v.e+'</span><br><b class="disp" style="font-weight:400;font-size:17px">'+esc(v.n)+'</b><br><span style="color:var(--mu);font-size:13px">'+v.t+' · from '+v.sh+'</span><br><span class="tag '+(v.pr?"in":"slot")+'">'+(v.pr?"Present ✓":"Tap to mark present")+'</span></button>'}).join("")+'</div>'+
+(ro?"":'<h3>Add a volunteer</h3><div class="tools"><input id="vn" placeholder="Name"><select id="vt"><option>Registration</option><option>Food</option><option>Stage</option><option>Decoration</option><option>Parking</option><option>Guest welcome</option></select><button class="btn" onclick="addV()">Add</button></div>')}
+function mark(i){var v=S.vols[i];v.pr=!v.pr;w();if(v.pr)confetti(20);toast(v.n+(v.pr?" is present 🙌":" marked absent"));R()}
+function addV(){var n=$("vn").value.trim();if(!n){toast("Enter the volunteer name");return}var t=$("vt").value;S.vols.push({id:S.vols.length,n:n,t:t,e:{Registration:"🎫",Food:"🍛",Stage:"🎤",Decoration:"🌸",Parking:"🚗","Guest welcome":"🙏"}[t],sh:"09:00",pr:false});w();toast("Volunteer added");R()}
+function pub(){var cf=S.couples.filter(function(c){return c.st=="confirmed"});return'<div class="hero"><h2>Samuhik Vivah Samaroh 2026</h2><p>Sunday, 20 December 2026 · Community Hall, Ahmedabad</p><p>'+cf.length+' couples will be blessed today 🙏</p><div class="cd" id="cd"></div></div>'+
+'<h3>The day, hour by hour</h3><div class="tl">'+[["08:00","Registration and welcome"],["10:00","Baraat arrival"],["11:00","Mandap rituals, couples in slot order"],["13:00","Bhojan for all guests"],["16:00","Vidaai and closing"]].map(function(s){return'<div><b>'+s[0]+'</b> &nbsp;'+s[1]+'</div>'}).join("")+'</div>'+
+'<h3>Announcements</h3><div class="note">🚗 Parking is behind the hall. Please use Gate 2 for entry.</div><div class="note">🍛 Bhojan starts at 1 PM. Please wait for the pheras to complete.</div>'+
+'<h3>Couples being blessed</h3><div class="wall">'+cf.map(function(c){return'<span style="background:'+COL[c.no%8]+'">'+esc(c.g.split(" ")[0])+' ♥ '+esc(c.b.split(" ")[0])+'</span>'}).join("")+'</div>'+
+'<h3>Find your couple’s slot</h3><div class="tools"><input id="sn" inputmode="numeric" placeholder="Couple no."><button class="btn" onclick="ps()">Check</button></div><div id="sr"></div><p><a href="#" onclick="toast(\'Opens Google Maps (demo)\');return false" style="color:var(--pk);font-weight:600">📍 Open venue in Google Maps</a></p>'}
+function ps(){var x=S.couples.find(function(c){return c.no==$("sn").value});$("sr").innerHTML=x?'<div class="panel" style="margin:0 0 10px"><b class="disp">#'+x.no+' '+esc(x.g)+' ♥ '+esc(x.b)+'</b><br>Reporting slot ⏰ '+x.slot+' '+tg(x.st)+'</div>':'<p>No couple found with that number.</p>'}
+R();
+</script></body></html>
